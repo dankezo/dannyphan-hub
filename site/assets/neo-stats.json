@@ -4,20 +4,20 @@
     "fail": 0,
     "github_forks": 3,
     "github_stars": 5,
-    "latest_release": "v3.3.3",
-    "npm_downloads_week": 603,
-    "npm_downloads_week_range": "2026-11-21..2026-11-27",
+    "latest_release": "v3.3.4",
+    "npm_downloads_week": 592,
+    "npm_downloads_week_range": "2026-11-22..2026-11-28",
     "pass": 1054,
     "skip": 2,
     "tests": 1056,
-    "version": "3.3.3"
+    "version": "3.3.4"
   },
   "baoan": {
     "companies": 82,
     "rows": 9237
   },
-  "bounty_prs_open": 12,
-  "generated_at": "2026-11-28T23:23:22.331Z",
+  "bounty_prs_open": 13,
+  "generated_at": "2026-11-29T23:23:23.454Z",
   "lab": {
     "legit_blocked": "0/12",
     "note_en": "REA only took 50/500 records with antiRea 3.0.0 + GATEKEY on, and 0/12 real user sessions were blocked",
