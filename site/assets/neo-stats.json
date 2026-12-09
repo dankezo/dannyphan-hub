@@ -6,7 +6,7 @@
     "github_stars": 6,
     "latest_release": "v3.3.6",
     "npm_downloads_week": 743,
-    "npm_downloads_week_range": "2026-12-01..2026-12-07",
+    "npm_downloads_week_range": "2026-12-02..2026-12-08",
     "pass": 1990,
     "skip": 2,
     "tests": 1992,
@@ -16,8 +16,8 @@
     "companies": 82,
     "rows": 9237
   },
-  "bounty_prs_open": 16,
-  "generated_at": "2026-12-08T23:23:18.859Z",
+  "bounty_prs_open": 26,
+  "generated_at": "2026-12-09T23:23:27.437Z",
   "lab": {
     "legit_blocked": "0/12",
     "note_en": "REA only took 50/500 records with antiRea 3.0.0 + GATEKEY on, and 0/12 real user sessions were blocked",
