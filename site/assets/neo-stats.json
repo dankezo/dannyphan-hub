@@ -4,20 +4,20 @@
     "fail": 0,
     "github_forks": 3,
     "github_stars": 6,
-    "latest_release": "v3.3.6",
-    "npm_downloads_week": 197,
-    "npm_downloads_week_range": "2026-12-06..2026-12-12",
+    "latest_release": "v3.5.0",
+    "npm_downloads_week": 141,
+    "npm_downloads_week_range": "2026-12-07..2026-12-13",
     "pass": 1990,
     "skip": 2,
     "tests": 1992,
-    "version": "3.3.6"
+    "version": "3.5.0"
   },
   "baoan": {
     "companies": 82,
     "rows": 9237
   },
   "bounty_prs_open": 2,
-  "generated_at": "2026-12-13T23:23:36.412Z",
+  "generated_at": "2026-12-14T23:23:26.743Z",
   "lab": {
     "legit_blocked": "0/12",
     "note_en": "REA only took 50/500 records with antiRea 3.0.0 + GATEKEY on, and 0/12 real user sessions were blocked",
@@ -62,5 +62,5 @@
       "url": "lab.dannyphan.me"
     }
   ],
-  "warnings_sent": 884
+  "warnings_sent": 886
 }
