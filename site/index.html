@@ -396,6 +396,14 @@ section.blk{position:relative;padding:clamp(70px,10vh,120px) clamp(16px,4vw,44px
 .mod .tags i{font-style:normal;font-family:var(--mono);font-size:10px;letter-spacing:.1em;border:1px solid var(--line);padding:6px 9px;color:var(--mut)}
 .mod .go{margin-top:22px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--paper)}
 .mod .go b{color:var(--acid);font-weight:400}
+.mod.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:48px}
+.mod.wide .mid{grid-column:1/-1}
+.mod.wide h3,.mod.wide p{grid-column:1}
+.mod.wide p{max-width:64ch}
+.mod.wide .tags{grid-column:2;grid-row:2;align-self:end;margin-top:16px}
+.mod.wide .go{grid-column:2;grid-row:3;align-self:start}
+@media(max-width:860px){.mod.wide{display:block}}
+@media(max-width:860px){.mod.wide{grid-column:auto}}
 .mod .bignum{position:absolute;right:14px;bottom:-16px;font-size:110px;font-weight:900;color:rgba(245,241,230,.05);line-height:1;pointer-events:none}
 /* projects master-detail (M7.6, Danny 10/11): click a module and all four
    collapse to compact rows on the left; the right panel - exactly as tall
@@ -665,7 +673,7 @@ html.no-motion *,html.no-motion *::before,html.no-motion *::after{animation-play
         <h2>Modules<br><span class="acid">on deck</span></h2>
         <a class="hchip" href="/slimmy">Slimmy <span aria-hidden="true">↗</span></a>
       </div>
-      <div class="idx" style="max-width:300px;line-height:2" data-i18n="modsNote">BỐN HỆ THỐNG ĐANG CHẠY THẬT.<br>CÓ NGƯỜI DÙNG THẬT, SỐ LIỆU THẬT.<br>KHÔNG CÓ HÀNG TRƯNG BÀY.</div>
+      <div class="idx" style="max-width:300px;line-height:2" data-i18n="modsNote">NĂM HỆ THỐNG ĐANG CHẠY THẬT.<br>CÓ NGƯỜI DÙNG THẬT, SỐ LIỆU THẬT.<br>KHÔNG CÓ HÀNG TRƯNG BÀY.</div>
     </div>
     <div class="mods">
       <a class="mod reveal" href="https://antirea.dannyphan.me" target="_blank" rel="noopener" data-cur="OPEN" data-tilt>
@@ -700,6 +708,14 @@ html.no-motion *,html.no-motion *::before,html.no-motion *::after{animation-play
         <div class="go" data-i18n="goAsk">HỎI THÊM <b>-&gt;</b></div>
         <div class="bignum">04</div><div class="shine"></div>
       </a>
+      <a class="mod wide reveal" href="https://chromewebstore.google.com/detail/ljhojlgcojmjopkblpljepehpkfepnao" target="_blank" rel="noopener" data-cur="OPEN" data-tilt>
+        <div class="mid"><span>MOD-05 // BROWSER EXTENSION</span><span class="st">v3.3.3 - LIVE</span></div>
+        <h3>Agent Autopilot</h3>
+        <p data-i18n="mod5Desc">Extension cho Chrome, Edge và Firefox: tự bấm Allow cho hộp quyền của AI agent, tự duyệt thẻ gửi/soạn email bằng công tắc riêng, lái hộp lựa chọn nét đứt và trả lời tự động theo từ khóa trên nhiều tab cùng lúc. Chạy 100% trên máy, gặp CAPTCHA là dừng ngay - không bao giờ tự giải.</p>
+        <div class="tags"><i>CHROME + EDGE + FIREFOX</i><i>AUTO-ALLOW</i><i>EMAIL CARDS</i><i>100% LOCAL</i></div>
+        <div class="go" data-i18n="goOpen">MỞ MODULE <b>-&gt;</b></div>
+        <div class="bignum">05</div><div class="shine"></div>
+      </a>
     </div>
     <div class="pjwrap" id="pjWrap">
       <div class="pjlist" id="pjList">
@@ -707,6 +723,7 @@ html.no-motion *,html.no-motion *::before,html.no-motion *::after{animation-play
         <button class="pjcard" data-pj="baoan" data-cur="OPEN"><div><div class="n">MOD-02 // SEARCH SYSTEM</div><h4>BaoAnSearch</h4><div class="t">SEARCH / PHARMA DATA / TURSO</div></div><span class="st">PRODUCTION</span></button>
         <button class="pjcard" data-pj="lab3d" data-cur="OPEN"><div><div class="n">MOD-03 // INTERACTIVE 3D LAB</div><h4>3Dlabobo</h4><div class="t">THREE.JS / PHYSICS / TEARDOWN</div></div><span class="st">LIVE</span></button>
         <button class="pjcard" data-pj="news" data-cur="OPEN"><div><div class="n">MOD-04 // AI PIPELINE</div><h4>News Translator</h4><div class="t">AI CURATION / PLAYWRIGHT</div></div><span class="st">RUNNING</span></button>
+        <button class="pjcard" data-pj="autopilot" data-cur="OPEN"><div><div class="n">MOD-05 // BROWSER EXTENSION</div><h4>Agent Autopilot</h4><div class="t">CHROME + EDGE + FIREFOX / AUTO-ALLOW</div></div><span class="st">v3.3.3 - LIVE</span></button>
       </div>
       <div class="pjdetail">
         <div class="vidwrap">
@@ -859,10 +876,11 @@ vi: {
   tokRateL: 'TỐC ĐỘ', tokPeakL: 'ĐỈNH HÔM NAY', crewArgon: 'MEDIA / MODEL / RED TEAM', crewNeo: 'MÈO TRỰC DECK',
   heatTitle: 'NHỊP SHIP HÀNG - 26 TUẦN GẦN NHẤT', heatStreakL: 'TUẦN ĐANG CHÁY', heatTotalL: 'NGÀY CÓ PUSH',
   heroSub: 'Kỹ sư bảo mật, đầu óc không chịu ngồi yên. Thấy hệ thống là muốn mở ra xem nó chạy thế nào, thấy giới hạn là muốn gỡ. Tự động hóa, dữ liệu, web, bảo mật, media - trong từ điển của tôi không có cụm <b>"không làm được"</b>.',
-  modsNote: 'BỐN HỆ THỐNG ĐANG CHẠY THẬT.<br>CÓ NGƯỜI DÙNG THẬT, SỐ LIỆU THẬT.<br>KHÔNG CÓ HÀNG TRƯNG BÀY.',
+  modsNote: 'NĂM HỆ THỐNG ĐANG CHẠY THẬT.<br>CÓ NGƯỜI DÙNG THẬT, SỐ LIỆU THẬT.<br>KHÔNG CÓ HÀNG TRƯNG BÀY.',
   mod1Desc: 'Thư viện TypeScript phía server chống cào dữ liệu: đo lượng theo từng danh tính, phát hiện bầy bot phối hợp, để lại bằng chứng điều tra được. Đã publish npm, JSR và MCP Registry - 1056 test, 0 dependency, đang gác cổng cho cả deck này.',
   mod2Desc: 'Hệ tra cứu dữ liệu dược cho đội BaoAn Pharma: 9.237 dòng, 82 công ty, chuẩn hóa từ giấy và brochure thật thành dữ liệu tìm được trong vài giây theo công ty, sản phẩm, hoạt chất, hàm lượng.',
   mod3Desc: 'Phòng lab 3D tương tác ngay trên trình duyệt: máy ép thủy lực nghiền mèo jelly tới 400 bar, và mèo mecha tháo rời từng hệ thống - X-Ray, view nổ tung, telemetry trực tiếp. Vật lý thật, mỗi lab đúng một file HTML, không cần cài đặt.',
+  mod5Desc: 'Extension cho Chrome, Edge và Firefox: tự bấm Allow cho hộp quyền của AI agent, tự duyệt thẻ gửi/soạn email bằng công tắc riêng, lái hộp lựa chọn nét đứt và trả lời tự động theo từ khóa trên nhiều tab cùng lúc. Chạy 100% trên máy, gặp CAPTCHA là dừng ngay - không bao giờ tự giải.',
   mod4Desc: 'Đường ống tin tự chạy: AI chọn bài đáng đọc, dịch, rồi Playwright tự đăng. Không biên tập viên, không người gác - một hệ thống xuất bản vận hành một mình từ đầu tới cuối.',
   goOpen: 'MỞ MODULE <b>-></b>', goAsk: 'HỎI THÊM <b>-></b>',
   pjPage: 'MỞ PAGE ->', pjBack: '<- TẤT CẢ MODULE',
@@ -919,10 +937,11 @@ en: {
   tokRateL: 'RATE', tokPeakL: 'PEAK TODAY', crewArgon: 'MEDIA / MODEL / RED TEAM', crewNeo: 'DECK CAT',
   heatTitle: 'SHIPPING RHYTHM - LAST 26 WEEKS', heatStreakL: 'WEEK STREAK', heatTotalL: 'ACTIVE DAYS',
   heroSub: 'Security engineer, restless mind. Show me a system and I want to open it up and see how it runs. Show me a limit and I want it gone. Automation, data, web, security, media - "can\'t be done" is not in my dictionary.',
-  modsNote: 'FOUR SYSTEMS, LIVE IN PRODUCTION.<br>REAL USERS, REAL NUMBERS.<br>NO SHOWROOM PIECES.',
+  modsNote: 'FIVE SYSTEMS, LIVE IN PRODUCTION.<br>REAL USERS, REAL NUMBERS.<br>NO SHOWROOM PIECES.',
   mod1Desc: 'Server-side TypeScript library against data scraping: per-identity metering, coordinated bot-herd detection, investigation-grade evidence. Published on npm, JSR and the MCP Registry - 1056 tests, zero dependencies, and it guards this very deck.',
   mod2Desc: 'Pharma data search for the BaoAn Pharma team: 9,237 rows, 82 companies, standardized from real paper and brochures into answers in seconds - by company, product, active ingredient, dosage.',
   mod3Desc: 'An interactive 3D lab right in the browser: a hydraulic press squashing jelly cats at up to 400 bar, and a mecha cat you take apart subsystem by subsystem - X-Ray, exploded views, live telemetry. Real physics, exactly one HTML file per lab, nothing to install.',
+  mod5Desc: 'A Chrome, Edge and Firefox extension that clicks Allow on AI agent permission boxes for you, auto-approves email send and draft cards behind its own separate toggle, steers dashed option boxes, and runs keyword auto-replies across many tabs at once. Runs 100% locally and stops the moment a CAPTCHA appears - it never solves one.',
   mod4Desc: 'A news pipeline that runs itself: AI picks the stories worth reading, translates them, then Playwright publishes. No editor, no gatekeeper - a publishing system operating alone, end to end.',
   goOpen: 'OPEN MODULE <b>-></b>', goAsk: 'ASK MORE <b>-></b>',
   pjPage: 'OPEN PAGE ->', pjBack: '<- ALL MODULES',
@@ -1628,7 +1647,8 @@ var PJ = {
   antirea: { desc: 'mod1Desc', video: 'assets/pj-antirea.webm', links: [['page', 'https://antirea.dannyphan.me'], ['repo', 'https://github.com/dankezo/antiRea']] },
   baoan: { desc: 'mod2Desc', video: 'assets/pj-baoan.webm', links: [] },
   lab3d: { desc: 'mod3Desc', video: 'assets/pj-lab3d.webm', links: [['page', 'https://3dlabobo.dannyphan.me/'], ['repo', 'https://github.com/dankezo/3Dlabobo']] },
-  news: { desc: 'mod4Desc', video: 'assets/pj-news.webm', links: [['ask', '#contact']] }
+  news: { desc: 'mod4Desc', video: 'assets/pj-news.webm', links: [['ask', '#contact']] },
+  autopilot: { desc: 'mod5Desc', video: 'assets/pj-autopilot.webm', links: [['page', 'https://chromewebstore.google.com/detail/ljhojlgcojmjopkblpljepehpkfepnao'], ['repo', 'https://github.com/dankezo/agent-autopilot']] }
 };
 var pjSection = document.getElementById('modules');
 function pjSelect(key) {
@@ -1659,7 +1679,7 @@ function pjSelect(key) {
   });
 }
 $$('#modules .mod').forEach(function (card, i) {
-  card.addEventListener('click', function (e) { e.preventDefault(); pjSelect(['antirea', 'baoan', 'lab3d', 'news'][i]); });
+  card.addEventListener('click', function (e) { e.preventDefault(); pjSelect(['antirea', 'baoan', 'lab3d', 'news', 'autopilot'][i]); });
 });
 $$('#pjList .pjcard').forEach(function (c) { c.addEventListener('click', function () { pjSelect(c.getAttribute('data-pj')); }); });
 var pjBackBtn = document.getElementById('pjBack');
